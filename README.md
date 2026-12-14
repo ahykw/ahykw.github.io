@@ -26,7 +26,7 @@ Research engineer at Sony Research.
 
 ### Journal
 
-- Koichi Saito, Julian Tanke, Christian Simon, Masato Ishii, Kazuki Shimada, Zachary Novack, Zhi Zhong, **Akio Hayakawa**, Takashi Shibuya, Yuki Mitsufuji, "SoundReactor: Frame-level Online Video-to-Audio Generation," TMLR (accepted) [[OpenReview](https://openreview.net/forum?id=Fi3Wob8YyE)] [[arXiv](https://arxiv.org/abs/2510.02110)] [[project](https://koichi-saito-sony.github.io/soundreactor/)]
+- Koichi Saito, Julian Tanke, Christian Simon, Masato Ishii, Kazuki Shimada, Zachary Novack, Zhi Zhong, **Akio Hayakawa**, Takashi Shibuya, Yuki Mitsufuji, "SoundReactor: Frame-level Online Video-to-Audio Generation," TMLR 2026 [[OpenReview](https://openreview.net/forum?id=Fi3Wob8YyE)] [[arXiv](https://arxiv.org/abs/2510.02110)] [[project](https://koichi-saito-sony.github.io/soundreactor/)]
 
 ### International Conference
 

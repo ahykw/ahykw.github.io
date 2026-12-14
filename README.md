@@ -24,10 +24,6 @@ Research engineer at Sony Research.
 
 ## Publications
 
-### Journal
-
-- Koichi Saito, Julian Tanke, Christian Simon, Masato Ishii, Kazuki Shimada, Zachary Novack, Zhi Zhong, **Akio Hayakawa**, Takashi Shibuya, Yuki Mitsufuji, "SoundReactor: Frame-level Online Video-to-Audio Generation," TMLR 2026 [[OpenReview](https://openreview.net/forum?id=Fi3Wob8YyE)] [[arXiv](https://arxiv.org/abs/2510.02110)] [[project](https://koichi-saito-sony.github.io/soundreactor/)]
-
 ### International Conference
 
 - Zhengyang Yu, **Akio Hayakawa**, Masato Ishii, Qingtao Yu, Xuesong Li, Takashi Shibuya, Yuki Mitsufuji, Jing Zhang, “Disen-Forcing: Disentangling Semantic Anchoring from Motion for Autoregressive Video Diffusion,” NeurIPS 2026 [[arXiv](https://arxiv.org/abs/2611.02822)] [[project](https://disen-forcing.github.io/)] [[code](https://github.com/Dijkstra14/Disen-Forcing)]
@@ -39,6 +35,10 @@ Research engineer at Sony Research.
 - Ho Kei Cheng, Masato Ishii, **Akio Hayakawa**, Takashi Shibuya, Alexander Schwing, Yuki Mitsufuji, "Taming Multimodal Joint Training for High-Quality Video-to-Audio Synthesis," CVPR 2025 [[arXiv](https://arxiv.org/abs/2412.15322)] [[code](https://github.com/hkchengrex/MMAudio)]
 - **Akio Hayakawa**, Masato Ishii, Takashi Shibuya, Yuki Mitsufuji, "MMDisCo: Multi-Modal Discriminator-Guided Cooperative Diffusion for Joint Audio and Video Generation", ICLR 2025 [[arXiv](https://arxiv.org/abs/2405.17842)] [[code](https://github.com/SonyResearch/MMDisCo)]
 - **Akio Hayakawa**, Yusuke Kurose, Kiyohito Tanaka, Kento Aida, Shin'ichi Satoh, Masaru Kitsuregawa, Tatsuya Harada, "Gastric cancer detection for gastroenterological endoscopy with local and multi-scale global information", CARS 2019
+
+### Journal
+
+- Koichi Saito, Julian Tanke, Christian Simon, Masato Ishii, Kazuki Shimada, Zachary Novack, Zhi Zhong, **Akio Hayakawa**, Takashi Shibuya, Yuki Mitsufuji, "SoundReactor: Frame-level Online Video-to-Audio Generation," TMLR 2026 [[OpenReview](https://openreview.net/forum?id=Fi3Wob8YyE)] [[arXiv](https://arxiv.org/abs/2510.02110)] [[project](https://koichi-saito-sony.github.io/soundreactor/)]
 
 ### Workshop
 

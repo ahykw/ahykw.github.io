@@ -23,10 +23,16 @@ Research engineer at Sony Research.
 - Sony Research Inc. (2023/04 - )
 
 ## Publications
+
+### Journal
+
+- Koichi Saito, Julian Tanke, Christian Simon, Masato Ishii, Kazuki Shimada, Zachary Novack, Zhi Zhong, **Akio Hayakawa**, Takashi Shibuya, Yuki Mitsufuji, "SoundReactor: Frame-level Online Video-to-Audio Generation," TMLR (accepted) [[OpenReview](https://openreview.net/forum?id=Fi3Wob8YyE)] [[arXiv](https://arxiv.org/abs/2510.02110)] [[project](https://koichi-saito-sony.github.io/soundreactor/)]
+
 ### International Conference
-- Zhengyang Yu, **Akio Hayakawa**, Masato Ishii, Qingtao Yu, Xuesong Li, Takashi Shibuya, Yuki Mitsufuji, Jing Zhang, “Disen-Forcing: Disentangling Semantic Anchoring from Motion for Autoregressive Video Diffusion,” NeurIPS 2026 [[arXiv](https://arxiv.org/abs/2611.02822)] [[project](https://disen-forcing.github.io/)]
+
+- Zhengyang Yu, **Akio Hayakawa**, Masato Ishii, Qingtao Yu, Xuesong Li, Takashi Shibuya, Yuki Mitsufuji, Jing Zhang, “Disen-Forcing: Disentangling Semantic Anchoring from Motion for Autoregressive Video Diffusion,” NeurIPS 2026 [[arXiv](https://arxiv.org/abs/2611.02822)] [[project](https://disen-forcing.github.io/)] [[code](https://github.com/Dijkstra14/Disen-Forcing)]
 - **Akio Hayakawa**, Yusuke Mukuta, Tatsuya Harada, "Linear Fusion MultiDiffusion for Fast Training-Free Spherical Panorama Generation," ECCV 2026 [[arXiv](https://arxiv.org/abs/2609.01997)] [[project](https://ahykw.github.io/lfmd/)] [[video](https://www.youtube.com/watch?v=NMfRe9VWnOo)]
-- **Akio Hayakawa**, Masato Ishii, Takashi Shibuya, Yuki Mitsufuji, "Step-by-Step Video-to-Audio Synthesis via Negative Audio Guidance," ECCV 2026 [[arXiv](https://arxiv.org/abs/2506.20995)] [[project](https://ahykw.github.io/sbsv2a/)] [[video](https://www.youtube.com/watch?v=dKAjGm24mqc)]
+- **Akio Hayakawa**, Masato Ishii, Takashi Shibuya, Yuki Mitsufuji, "Step-by-Step Video-to-Audio Synthesis via Negative Audio Guidance," ECCV 2026 [[arXiv](https://arxiv.org/abs/2506.20995)] [[project](https://ahykw.github.io/sbsv2a/)] [[video](https://www.youtube.com/watch?v=dKAjGm24mqc)] [[code](https://github.com/SonyResearch/step-by-step-v2a)]
 - Christian Simon, Masato Ishii, Wei-Yao Wang, Koichi Saito, **Akio Hayakawa**, Dongseok Shim, Zhi Zhong, Shuyang Cui, Takashi Shibuya, Shusuke Takahashi, Yuki Mitsufuji, “Echoes Over Time: Unlocking Length Generalization in Video-to-Audio Generation Models,” CVPR 2026 [[arXiv](https://arxiv.org/abs/2602.20981)] [[project](https://echoesovertime.github.io/)]
 - Christian Simon, Masato Ishii, **Akio Hayakawa**, Zhi Zhong, Shusuke Takahashi, Takashi Shibuya, Yuki Mitsufuji, "TITAN-Guide: Taming Inference-Time Alignment for Guided Text-to-Video Diffusion Models," ICCV 2025 [[arXiv](https://arxiv.org/abs/2508.00289)] [[project](https://titanguide.github.io/)]
 - Masato Ishii, **Akio Hayakawa**, Takashi Shibuya, Yuki Mitsufuji, "A Simple but Strong Baseline for Sounding Video Generation: Effective Adaptation of Audio and Video Diffusion Models for Joint Generation", IJCNN 2025 [[arXiv](https://arxiv.org/abs/2409.17550)] [[code](https://github.com/SonyResearch/SVG_baseline)]
@@ -48,7 +54,6 @@ Research engineer at Sony Research.
 ### Preprint
 - Zhengyang Yu, **Akio Hayakawa**, Masato Ishii, Qingtao Yu, Takashi Shibuya, Jing Zhang, Yuki Mitsufuji, "AutoRefiner: Improving Autoregressive Video Diffusion Models via Reflective Refinement Over the Stochastic Sampling Path," 2025 [[arXiv](https://arxiv.org/abs/2512.11203)]
 - Masato Ishii, **Akio Hayakawa**, Takashi Shibuya, Yuki Mitsufuji, "Coherent Audio-Visual Editing via Conditional Audio Generation Following Video Edits," 2025 [[arXiv](https://arxiv.org/abs/2512.07209)]
-- Koichi Saito, Julian Tanke, Christian Simon, Masato Ishii, Kazuki Shimada, Zachary Novack, Zhi Zhong, **Akio Hayakawa**, Takashi Shibuya, Yuki Mitsufuji, "SoundReactor: Frame-level Online Video-to-Audio Generation," 2025 [[arXiv](https://arxiv.org/abs/2510.02110)]
 - Takuya Narihira, Javier Alonsogarcia, Fabien Cardinaux, **Akio Hayakawa**, Masato Ishii, Kazunori Iwaki, Thomas Kemp, Yoshiyuki Kobayashi, Lukas Mauch, Akira Nakamura, Yukio Obuchi, Andrew Shin, Kenji Suzuki, Stephen Tiedmann, Stefan Uhlich, Takuya Yashima, Kazuki Yoshiyama, "Neural Network Libraries: A Deep Learning Framework Designed from Engineers' Perspectives", 2021 [[arXiv](https://arxiv.org/abs/2102.06725)]
 
 ## Open-source Contributions

@@ -11,14 +11,11 @@ a,button{transition:color .15s,background .15s}
 :focus-visible{outline:3px solid #77aeff;outline-offset:4px}
 svg.defs{position:absolute}
 .icon{display:inline-block;width:1.2em;height:1.2em;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}
-header,nav,.contacts,.contacts a,.cv,.heading,.meta,.links,.bar,footer,.search,#demoLinks{display:flex;align-items:center}
+header,nav,.contacts,.contacts a,.heading,.meta,.links,.bar,footer,.search,#demoLinks{display:flex;align-items:center}
 footer,.heading,.bar,#demoLinks{justify-content:space-between}
 header{justify-content:flex-end;height:68px;border-bottom:1px solid var(--line)}
 nav,.contacts,.heading a,.links,footer{font-size:14px;font-weight:500}
 nav{gap:34px}
-.cv{color:var(--blue);gap:5px;padding:6px 13px;border-radius:7px;background:var(--fog)}
-.cv:hover{background:#e2ecff;text-decoration:none}
-.cv svg{width:14px}
 .profile{display:grid;grid-template-columns:59% 41%;align-items:center;padding:52px 0 61px}
 h1,h2,h3,h4,p{margin:0}
 h1,h2{font:normal clamp(52px,6.4vw,80px)/1.08 var(--serif);letter-spacing:-.052em}
@@ -140,7 +137,6 @@ dialog{padding:15px;border-radius:13px}
 }
 @media(max-width:500px){
 nav{gap:13px;font-size:12.5px}
-.cv{padding:5px 8px;gap:2px}
 h2{font-size:29px}
 .profile{grid-template-columns:1fr 22vw}
 .portrait img{width:22vw}
@@ -157,7 +153,6 @@ h2{font-size:29px}
  .heading a{font-size:11px;white-space:nowrap}
  #research h2{font-size:23px}
  nav{gap:8px;font-size:12px}
- .cv{padding:6px 8px;gap:3px}
  .position{font-size:12px}
  .signal{width:43%}
 }
@@ -172,6 +167,8 @@ h1{font-size:clamp(54px,6vw,76px)}
 .contacts{gap:9px;margin-top:20px}
 .contacts a,.links a,.figure-link{border:1px solid #ced8e6;border-radius:7px;background:white;line-height:1.2;font-weight:500;white-space:nowrap}
 .contacts a{padding:8px 12px;font-size:13px}
+.contacts .cv{background:#eff5ff;border-color:#c4d7fa;color:#1452b9;gap:3px}
+.contacts .cv .icon{width:12px}
 .contacts .icon{width:16px;height:16px}
 .links{gap:6px}
 .links a,.figure-link{padding:6px 10px;gap:5px;font-size:12.5px;color:#164da7}
@@ -210,6 +207,11 @@ dialog:has(figure) .bar h2{font:600 21px/1.35 -apple-system,sans-serif;letter-sp
  .feature .meta{gap:5px}
  .feature .meta>*{font-size:11px;padding:4px 6px}
 }
+@media(min-width:761px) and (max-width:880px){
+ .contacts{gap:6px}
+ .contacts a{font-size:12px;padding:7px 7px;gap:4px}
+ .contacts .icon{width:13px;height:13px}
+}
 @media(max-width:760px){
  header{height:auto;min-height:62px;flex-wrap:wrap}
  .profile{grid-template-columns:1fr 26%;padding:27px 0 24px}
@@ -242,11 +244,13 @@ dialog:has(figure) .bar h2{font:600 21px/1.35 -apple-system,sans-serif;letter-sp
  .contacts{gap:5px}
  .contacts a{padding:7px 8px}
 }
-@media(max-width:440px){
- .contacts a{padding:7px 8px}
+@media(max-width:500px){
+ .contacts a{padding:7px 5px}
  .contacts .icon{display:none}
  .contacts{justify-content:space-between}
  .contacts a{justify-content:center;flex-grow:1}
+}
+@media(max-width:440px){
  .bio{font-size:15px}
  .heading{gap:4px}
  .paper .links .icon{display:none}
@@ -254,7 +258,7 @@ dialog:has(figure) .bar h2{font:600 21px/1.35 -apple-system,sans-serif;letter-sp
  .feature .links a{padding:6px 8px}
 }
 @media(max-width:365px){
- .contacts a{font-size:11px;padding:7px 4px}
+ .contacts a{font-size:11px;padding:7px 3px}
  .feature .links .icon{display:none}
  .paper .meta>*{font-size:10px}
  .paper .links a{padding:6px 7px}

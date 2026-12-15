@@ -1,6 +1,6 @@
-# Akio Hayakawa
+# [Akio Hayakawa](https://ahykw.github.io/)
 
-Research engineer at Sony Research.
+Sony Group Corporation
 
 #### Links
 
@@ -13,14 +13,15 @@ Research engineer at Sony Research.
 
 ## Education
 
+- PhD student at the University of Tokyo, supervised by [Prof. Tatsuya Harada](https://www.mi.t.u-tokyo.ac.jp/)
 - M.S. in Information Science and Technology, the University of Tokyo (2016/04 - 2018/03)
 - B.S. in Engineering, the University of Tokyo (2012/04 - 2016/03)
 
 
 ## Work Experience
 
-- R&D Center, Sony Corp. (2018/04 - 2023/03)
-- Sony Research Inc. (2023/04 - )
+- Sony Group Corporation (Apr. 2018 – present)
+  - Seconded to Sony Research Inc. (2023 – 2026)
 
 ## Publications
 
@@ -42,12 +43,11 @@ Research engineer at Sony Research.
 
 ### Workshop
 
-- Naoki Matsunaga, Masato Ishii, **Akio Hayakawa**, Kenji Suzuki, Takuya Narihira, "Fine-grained Image Editing by Pixel-wise Guidance Using Diffusion Models", CVPRW AI4CC 2023 [[arXiv](https://arxiv.org/abs/2212.02024)]
+- Naoki Matsunaga, Masato Ishii, **Akio Hayakawa**, Kenji Suzuki, Takuya Narihira, "Fine-grained Image Editing by Pixel-wise Guidance Using Diffusion Models", CVPRW AI4CC 2023 [**Best Paper**](https://ai-for-content-creation.github.io/2023/) [[arXiv](https://arxiv.org/abs/2212.02024)]
 
 ### Domestic Conference
 
 - Hiromichi Kamata, Yuiko Sakuma, **Akio Hayakawa**, Masato Ishii, Takuya Narihira, "Instruct 3D-to-3D: Text Instruction Guided 3D-to-3D conversion", MIRU 2023 [[arXiv](https://arxiv.org/abs/2303.15780)]
-- **Akio Hayakawa**, Jun Nishikawa, Masato Ishii, "任意の画像生成モデルに対する汎用リファイナーとしての拡散確率モデルの応用", MIRU 2022 
 - Naofumi Akimoto, **Akio Hayakawa**, Andrew Shin, Takuya Narihira, "Reference-based video colorization with spatiotemporal correspondence", MIRU 2021 [[arXiv](https://arxiv.org/abs/2011.12528)]
 - **Akio Hayakawa**, Takuya Narihira, "Out-of-core training for extremely large-scale neural networks with adaptive window-based scheduling", MIRU 2021 [[arXiv](https://arxiv.org/abs/2010.14109)]
 
@@ -59,9 +59,6 @@ Research engineer at Sony Research.
 ## Open-source Contributions
 
 - Core contributor to [Neural Network Libraries (NNabla)](https://github.com/sony/nnabla), with contributions spanning the Python API, C++ backend, CUDA optimization, GPU memory management, and distributed large-scale training.
-
-## Patents
-- Yoshiyuki Kobayashi, Andrew Shin, **Akio Hayakawa**, Takayoshi Takayanagi, Hirotaka Suzuki, "Bias adjustment device, information processing device, information processing method, and information processing program", US Patent App. 17/771,051, 2022
 
 ## Prizes
 
@@ -75,5 +72,5 @@ Research engineer at Sony Research.
 ## Professional Activities
 
 - Executive co-chair for the 29th Meeting on Image Recognition and Understanding (MIRU2026).
-- Conference Reviewer: CVPR, ECCV, ICLR, NeurIPS
+- Conference Reviewer: CVPR, ECCV, ICLR, ICML, NeurIPS
 - Reviewer Recognition: Top 200 Reviewer (ICLR 2026), [Outstanding Reviewer (ECCV 2026)](https://eccv.ecva.net/Conferences/2026/ProgramCommittee)

@@ -284,16 +284,16 @@ dialog:has(figure) .bar h2{font:600 21px/1.35 -apple-system,sans-serif;letter-sp
 #activities dl>div{display:grid;grid-template-columns:23% 1fr;padding:21px 0}
 #activities dl>div+div{border-top:1px solid #e6ebf1}
 #activities dd{margin:0;line-height:1.65}
-#activities li{display:grid;grid-template-columns:116px 1fr}
+#activities li{display:grid;grid-template-columns:150px 1fr}
 #activities li>span{font-size:14px;color:var(--quiet);font-variant-numeric:tabular-nums;line-height:1.76}
 #activities a{color:var(--blue);white-space:nowrap;justify-self:start}
-#activities .slides{margin-left:8px;font-size:14px}
+#activities .talk-link{margin-left:8px;font-size:14px}
 @media(max-width:1000px){
  .background{gap:4%}
  .background :is(ul,.employment){font-size:14px}
  .background :is(li,.employment p) span:last-of-type{font-size:12px}
  #activities dl>div{grid-template-columns:26% 1fr}
- #activities li{grid-template-columns:100px 1fr}
+ #activities li{grid-template-columns:144px 1fr}
 }
 @media(max-width:815px){
  .background{grid-template-columns:1fr;gap:20px;padding:19px 0 21px;margin-bottom:29px}
@@ -303,8 +303,8 @@ dialog:has(figure) .bar h2{font:600 21px/1.35 -apple-system,sans-serif;letter-sp
  #activities dl>div{grid-template-columns:1fr;gap:10px;padding:17px 0}
  #activities li{grid-template-columns:95px 1fr}
  #activities ul{gap:8px;font-size:14px}
- #activities li>span{font-size:13px}
- #activities .slides{margin-left:3px;font-size:13px}
+ #activities li>span{font-size:13px;text-wrap:balance}
+ #activities .talk-link{margin-left:3px;font-size:13px}
 }
 @media(max-width:365px){
  .background :is(li,.employment p){column-gap:6px}

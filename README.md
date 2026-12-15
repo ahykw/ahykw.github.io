@@ -67,8 +67,9 @@ Sony Group Corporation
 
 - **Mitou Creator** selected by Information-technology Promotion Agency (IPA), Japan, 2017 [[link](https://www.ipa.go.jp/jinzai/mitou/it/2017/gaiyou_f-4.html)]
 
-## Invited presentations
+## Talks & Tutorials
 
+- Audio-Visual Generation, NeurIPS 2026 Expo [[Workshop](https://neurips.cc/virtual/2026/loc/sydney/180221)]
 - "Tutorial on Diffusion Models" in The 29th Symposium on Sensing via Image Information (SSII) 2023 (> 15,000 views) [[slides](https://speakerdeck.com/ssii/ssii2023-ss1)]
 - "Tutorial on Diffusion Models and Recent Trends" in The 37th Annual Conference of Japanese Society for Artificial Intelligence (JSAI) 2023
 

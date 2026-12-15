@@ -13,9 +13,12 @@ Sony Group Corporation
 
 ## Education
 
-- PhD student at the University of Tokyo, supervised by [Prof. Tatsuya Harada](https://www.mi.t.u-tokyo.ac.jp/)
+- PhD student at the University of Tokyo
+  - Advisor · [Prof. Tatsuya Harada](https://www.mi.t.u-tokyo.ac.jp/)
 - M.S. in Information Science and Technology, the University of Tokyo (2016/04 - 2018/03)
+  - Advisor · [Prof. Tatsuya Harada](https://www.mi.t.u-tokyo.ac.jp/)
 - B.S. in Engineering, the University of Tokyo (2012/04 - 2016/03)
+  - Advisor · Prof. Yoshihiko Nakamura
 
 
 ## Work Experience
